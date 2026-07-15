@@ -1,0 +1,111 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    background-color:#F3F4F6;
+}
+
+/* Sidebar */
+.sidebar{
+    width:220px;
+    height:100vh;
+    background-color:#1F2937;
+    padding-top:20px;
+}
+
+.sidebar h2{
+    color:#FFFFFF;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.sidebar a{
+    display:block;
+    color:#FFFFFF;
+    text-decoration:none;
+    padding:15px;
+    transition:0.3s;
+}
+
+/* Hover Effect */
+.sidebar a:hover{
+    background-color:#374151;
+}
+
+/* Active Link */
+.sidebar a.active{
+    background-color:#2563EB;
+}
+
+/* Main Content */
+main{
+    flex:1;
+    padding:20px;
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+/* Grid */
+.grid-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background-color:#FFFFFF;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+    background-color:#FFFFFF;
+}
+
+th,td{
+    border:1px solid #D1D5DB;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background-color:#2563EB;
+    color:white;
+}
+
+/* Form */
+form{
+    background-color:#FFFFFF;
+    padding:20px;
+    border-radius:10px;
+    width:400px;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+}
+
+button{
+    background-color:#2563EB;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color:#1D4ED8;
+}
